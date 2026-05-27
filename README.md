@@ -218,3 +218,4 @@
 👉 Use this:
 
 **“Developed an AI-powered Trip Planner using Flask and React that generates optimized day-wise itineraries with famous place prioritization, smart route optimization, hotel and transport booking integration, and dynamic image rendering using APIs like Groq, Unsplash, and OpenStreetMap.”**
+"# Tripgenie_ml" 
